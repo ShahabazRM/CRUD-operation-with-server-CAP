@@ -1,0 +1,58 @@
+<mvc:View
+   xmlns:mvc="sap.ui.core.mvc"
+   xmlns="sap.m"
+   controllerName="ui5.demo.apps.controller.Display"
+   xmlns:l="sap.ui.layout"
+	xmlns:f="sap.ui.layout.form"
+>
+   <Page
+      showNavButton="true"
+      title="Display screen"
+      titleAlignment="Center"
+      navButtonPress="onPageNavButtonPress"
+   >
+      <content>
+        <VBox class="sapUiSmallMargin">
+            <f:SimpleForm id="idSimpleFormDisplay"
+                editable="true"
+                layout="ResponsiveGridLayout"
+                title="Employee Details"
+                labelSpanXL="3"
+                labelSpanL="3"
+                labelSpanM="3"
+                labelSpanS="12"
+                adjustLabelSpan="false"
+                emptySpanXL="4"
+                emptySpanL="4"
+                emptySpanM="4"
+                emptySpanS="0"
+                columnsXL="1"
+                columnsL="1"
+                columnsM="1"
+                singleContainerFullSize="false" >
+                <f:content>
+                    <Label text="Employee ID" />
+                    <Input enabled="false" value="{ID}" /> 
+                    <Label text="Full Name" />
+                    <Input value="{fname}" />
+                    <Input value="{lname}" />
+                    <Label text="Salary" />
+                    <Input value="{salary}">
+                    </Input>
+                    <Input value="{currency_code}">
+                        <layoutData>
+                            <l:GridData span="XL1 L2 M2 S4" />
+                        </layoutData>
+                    </Input>
+                    <Label text="Email" />
+                    <Input value="{email}" />
+                    <Label text="" />
+                    <Button text="Save Employee" type="Accept" press="onSaveEmployee"/>
+                    <Button text="Delete" type="Reject" press="onDeleteButton"/>
+                    
+                </f:content>
+            </f:SimpleForm>
+	    </VBox>
+      </content>
+   </Page>
+</mvc:View>

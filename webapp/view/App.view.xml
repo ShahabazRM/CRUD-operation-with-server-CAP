@@ -1,0 +1,7 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m"  controllerName="ui5.demo.apps.controller.BaseController">
+<Shell backgroundImage="./resources/bg.jpg" logo="./resources/logo.png">
+<App id="app">
+  
+</App>
+</Shell>
+</mvc:View>

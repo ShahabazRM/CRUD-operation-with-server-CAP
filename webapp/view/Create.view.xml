@@ -1,0 +1,48 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" controllerName="ui5.demo.apps.controller.Create" xmlns:l="sap.ui.layout"
+	xmlns:f="sap.ui.layout.form">
+<Page showNavButton="true" title="Create screen" titleAlignment="Center" navButtonPress="onPageNavButtonPress">
+    <content>
+        <VBox class="sapUiSmallMargin">
+            <f:SimpleForm id="idSimpleFormChange354"
+                editable="true"
+                layout="ResponsiveGridLayout"
+                title="Employee Details"
+                labelSpanXL="3"
+                labelSpanL="3"
+                labelSpanM="3"
+                labelSpanS="12"
+                adjustLabelSpan="false"
+                emptySpanXL="4"
+                emptySpanL="4"
+                emptySpanM="4"
+                emptySpanS="0"
+                columnsXL="1"
+                columnsL="1"
+                columnsM="1"
+                singleContainerFullSize="false" >
+                <f:content>
+                     <Label text="Full Name" />
+                    <Input value="{fname}" />
+                    <Input value="{lname}" />
+                    <Label text="Salary" />
+                    <Input value="{salary}">
+                    </Input>
+                    <Input value="{currency_code}">
+                        <layoutData>
+                            <l:GridData span="XL1 L2 M2 S4" />
+                        </layoutData>
+                    </Input>
+                    <!-- <Label text="Employee ID" />
+                    <Input value="{ID}" /> -->
+                    <Label text="Email" />
+                    <Input value="{email}" />
+                    <Label text="" />
+                    <Button text="Save" type="Accept" press="onSaveButtonPress"/>
+                    <Button text="Cancel" type="Emphasized"/>
+                    
+                </f:content>
+            </f:SimpleForm>
+	    </VBox>
+    </content>
+</Page>
+</mvc:View>

@@ -1,0 +1,110 @@
+{
+    "_version": "1.18.0",
+    "sap.app": {
+        "id": "ui5.demo.apps",
+        "type": "application",
+        "i18n": "i18n/i18n.properties",
+        "title": "{{pageTitle}}",
+        "description": "{{description}}",
+        "applicationVersion": {
+            "version": "1.0.0"
+        },
+        "dataSources": {
+            "tableData": {
+                "uri": "./data/data.json",
+                "type": "JSON"
+            },
+             "employee_service": {
+                "uri": "/employee_service/v2/odata/v4/employee",
+                "type": "OData",
+                "settings": {
+                "odataVersion": "2.0"
+                }
+            }
+         
+        }
+        
+       
+    },
+    "sap.ui": {
+        "technology": "UI5",
+        "deviceTypes":{
+            "desktop": true,
+            "phone": true,
+            "tablet": true
+        }
+    },
+    "sap.ui5": {
+        "rootView":{
+            "viewName": "ui5.demo.apps.view.App",
+            "type": "XML",
+            "id":"app"
+        },
+        "dependencies": {
+            "minUI5Version": "1.93",
+            "libs": {
+                "sap.m":{},
+                "sap.ui.core":{}
+            }
+        },
+        "models": {
+            "i18n": {
+                "type": "sap.ui.model.resource.ResourceModel",
+                "settings":{ 
+                    "bundleName" : "ui5.demo.apps.i18n.i18n",
+                    "supportedLocales": [""],
+                    "fallbackLocale": ""
+                }
+            },
+            "employee":{
+                "type" : "sap.ui.model.json.JSONModel",
+                "dataSource": "tableData"
+            },
+            "":{
+                "dataSource": "employee_service",
+                "settings": {
+                     "defaultBindingMode":"TwoWay"
+                }
+            }
+        },
+       "routing": {
+            "config":{
+                "routerClass": "sap.m.routing.Router",
+                "viewPath": "ui5.demo.apps.view",
+                "controlId": "app",
+                "controlAggregation": "pages",
+                "viewType": "XML"
+            },
+            "routes":[
+                {
+                    "pattern": "",
+                    "name": "initial",
+                    "target":["landingpage"]
+                },
+                {
+                    "pattern": "create",
+                    "name": "create",
+                    "target":["create"]
+                },
+                {
+                    "pattern": "display/{employeeID}",
+                    "name": "display",
+                    "target":["display"]
+                }
+                
+            ],
+            "targets": {
+                "landingpage":{
+                    "viewName": "LandingPage"
+                },
+                "create":{
+                    "viewName": "Create"
+                },
+                "display":{
+                    "viewName": "Display"
+                }
+            }
+
+       }
+    }
+}

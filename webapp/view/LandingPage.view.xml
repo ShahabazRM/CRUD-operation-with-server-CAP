@@ -1,0 +1,6 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" xmlns:core="sap.ui.core" controllerName="ui5.demo.apps.controller.LandingPage">
+
+   <!-- <mvc:XMLView viewName="ui5.demo.apps.view.SecondView"></mvc:XMLView> -->
+   <core:Fragment type="XML" fragmentName="ui5.demo.apps.fragment.EmployeeTable"></core:Fragment>
+ 
+</mvc:View>

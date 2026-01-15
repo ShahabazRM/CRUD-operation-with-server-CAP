@@ -1,0 +1,27 @@
+{
+  "name": "crud_using_cap_server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShahabazRM/CRUD-operation-with-server-CAP.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ShahabazRM/CRUD-operation-with-server-CAP/issues"
+  },
+  "homepage": "https://github.com/ShahabazRM/CRUD-operation-with-server-CAP#readme",
+  "description": "",
+  "dependencies": {
+    "ui5-middleware-simpleproxy": "^3.6.1"
+  },
+  "ui5": {
+    "dependencies":[
+      "ui5-middleware-simpleproxy"
+    ]
+  }
+}
